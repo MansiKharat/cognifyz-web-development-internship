@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Interactive Playground</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                JS<span>Playground.</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <p class="eyebrow">MY JAVASCRIPT PROJECT</p>
+
+                <h1>
+                    Explore the Power of
+                    <span>JavaScript</span>
+                </h1>
+
+                <p class="hero-description">
+                    Welcome to my interactive JavaScript playground.
+                    Try the colour changer, discover your greeting,
+                    and calculate numbers using simple JavaScript.
+                </p>
+
+                <a href="#features" class="primary-btn">
+                    Explore Features
+                </a>
+
+                <div class="hero-decoration decoration-one"></div>
+                <div class="hero-decoration decoration-two"></div>
+
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">INTERACTIVE DEMONSTRATIONS</p>
+                    <h2>JavaScript <span>Features</span></h2>
+                    <p>
+                        Three simple activities demonstrating
+                        JavaScript functionality.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <!-- Feature 1: Colour Changer -->
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+
+                        <span class="card-number">01 / INTERACTION</span>
+
+                        <h3>Colour Changer</h3>
+
+                        <p>
+                            Click the button to change its colour
+                            using JavaScript.
+                        </p>
+
+                        <div class="color-demo">
+                            <button id="colorButton" class="color-button">
+                                Click to Change Colour
+                            </button>
+                        </div>
+
+                        <p class="small-note">
+                            Try clicking the button multiple times.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2: Greeting -->
+                    <div class="feature-card">
+                        <div class="feature-icon">☀️</div>
+
+                        <span class="card-number">02 / TIME BASED</span>
+
+                        <h3>Greeting Message</h3>
+
+                        <p>
+                            Get a greeting based on the current
+                            time of your device.
+                        </p>
+
+                        <div class="greeting-demo">
+                            <div class="clock-icon">🕒</div>
+
+                            <button id="greetingButton" class="primary-btn">
+                                Show My Greeting
+                            </button>
+                        </div>
+
+                        <p class="small-note">
+                            Your greeting appears in an alert popup.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3: Calculator -->
+                    <div class="feature-card">
+                        <div class="feature-icon">🧮</div>
+
+                        <span class="card-number">03 / CALCULATION</span>
+
+                        <h3>Addition Calculator</h3>
+
+                        <p>
+                            Enter two numbers and calculate
+                            their sum instantly.
+                        </p>
+
+                        <div class="calculator">
+
+                            <input
+                                type="number"
+                                id="numberOne"
+                                placeholder="Enter first number"
+                            >
+
+                            <div class="plus-sign">+</div>
+
+                            <input
+                                type="number"
+                                id="numberTwo"
+                                placeholder="Enter second number"
+                            >
+
+                            <button id="calculateButton" class="primary-btn">
+                                Calculate Sum
+                            </button>
+
+                            <div class="result-box">
+                                <span>Your Result</span>
+                                <h4 id="result">0</h4>
+                            </div>
+
+                            <button id="resetButton" class="reset-btn">
+                                Reset Calculator
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container about-content">
+
+                <p class="eyebrow">ABOUT THIS PROJECT</p>
+
+                <h2>Learning JavaScript Through Practice</h2>
+
+                <p>
+                    This project demonstrates basic JavaScript concepts
+                    including event handling, conditional statements,
+                    time-based logic and arithmetic operations.
+                    It was created as part of my Web Development
+                    Internship learning journey.
+                </p>
+
+                <div class="technology-list">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © 2026 JavaScript Playground.
+                 Created by Mansi Kharat | Cognifyz.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
