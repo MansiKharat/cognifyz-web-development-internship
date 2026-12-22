@@ -1,10 +1,10 @@
 # ✨ Cognifyz Technologies | Web Development Internship
 
-\<p align="center">
-\<strong>Learning • Building • Creating • Growing\</strong>
-\<br>
+<p align="center">
+<strong>Learning • Building • Creating • Growing\</strong>
+<br>
 My journey into Web Development through hands-on projects and practical learning.
-\</p>
+</p>
 
 ---
 
@@ -99,10 +99,10 @@ A beginner Web Developer passionate about learning, experimenting with new techn
 
 ---
 
-\<p align="center">
-\<strong>✨ Every line of code is another step forward! ✨\</strong>
-\<br>
+<p align="center">
+<strong>✨ Every line of code is another step forward! ✨\</strong>
+<br>
 Thanks for visiting my repository! ❤️
-\</p>
+</p>
 
 *More internship projects will be added as I progress through the remaining tasks.*
